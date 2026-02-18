@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "puppeteer": "1.12.2"
+    "puppeteer": "24.15.0"
   },
   "devDependencies": {
     "webpack": "^4.29.6",
